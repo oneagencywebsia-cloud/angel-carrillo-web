@@ -1,7 +1,7 @@
 /* Google Analytics 4 con consentimiento previo: no se carga nada de Google hasta pulsar "Aceptar". */
 (function () {
   'use strict';
-  var ID = 'G-RJE6GB4ZR1';
+  var ID = 'G-JDG1VNKH1H';
   var KEY = 'consent-analytics'; // 'granted' | 'denied'
   var loaded = false;
 
