@@ -31,3 +31,12 @@
 - [Inicio](https://angelcarrillo.es/): quién es Ángel, su historia, la agencia y preguntas frecuentes
 - [Servicios](https://angelcarrillo.es/servicios/): índice de servicios
 - [Mapa del sitio](https://angelcarrillo.es/sitemap.xml)
+
+## Guías y recursos nuevos
+- [Partes de trabajo con Telegram e IA: cómo se monta paso a paso](https://angelcarrillo.es/blog/partes-de-trabajo-con-telegram-y-ia/): Cómo registrar partes de trabajo con un mensaje de Telegram y una IA que los ordena: herramientas, pasos, errores que evitar y cuándo conviene. Basado en un sistema real.
+- [Qué es un agente de IA y qué puede hacer por un negocio pequeño](https://angelcarrillo.es/blog/que-es-un-agente-de-ia-para-negocios/): Qué es un agente de IA, en qué se diferencia de un chatbot o de una automatización, ejemplos reales para un negocio pequeño y sus límites. Explicado sin tecnicismos.
+- [Cómo automatizar el seguimiento de presupuestos con WhatsApp y email](https://angelcarrillo.es/blog/seguimiento-de-presupuestos-automatico/): Método para que ningún presupuesto se quede sin seguimiento: estados, recordatorios por WhatsApp o email y cuándo parar. Con ejemplo y precauciones sobre consentimiento.
+- [WhatsApp Business o chatbot con IA: cuál necesita tu negocio](https://angelcarrillo.es/blog/whatsapp-business-o-chatbot-con-ia/): Diferencias entre la app WhatsApp Business y un asistente con IA conectado por la API: qué hace cada uno, cuándo basta el primero y cuándo compensa el segundo.
+- [Cómo elegir a quien automatice tu negocio: 8 preguntas antes de contratar](https://angelcarrillo.es/blog/como-elegir-quien-automatice-tu-negocio/): Preguntas que debes hacer antes de contratar a una persona o agencia para automatizar tu negocio con IA, y las señales de alarma. Lista práctica para pymes y autónomos.
+- [IA y automatización para electricistas e instaladores](https://angelcarrillo.es/servicios/ia-para-electricistas-e-instaladores/): Automatización con IA para empresas de electricidad e instalaciones: partes de obra desde el móvil, avisos, lectura de facturas y copias de seguridad. Con un caso real en Santaella.
+- [Glosario de automatización e IA para negocios](https://angelcarrillo.es/glosario/): definiciones sencillas de los términos clave

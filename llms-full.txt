@@ -251,3 +251,357 @@ Preguntas frecuentes:
 - ¿La IA puede leer facturas hechas a mano o en foto? Los modelos actuales leen PDF e imágenes, aunque la calidad de la foto influye. Lo que no se lee con claridad se marca para revisión.
 - ¿Necesito cambiar de programa de contabilidad? Normalmente no. La lectura con IA se conecta a lo que ya usas, o deja los datos en una hoja lista para importar.
 
+
+## Partes de trabajo con Telegram e IA: cómo se monta paso a paso
+URL: https://angelcarrillo.es/blog/partes-de-trabajo-con-telegram-y-ia/
+
+Guía
+
+Partes de trabajo con Telegram e IA: cómo se monta paso a paso
+En resumen: Un parte de trabajo se puede registrar con un mensaje de Telegram: un bot recibe el texto, una IA lo convierte en campos ordenados (cliente, trabajadores, horas, material) y lo guarda en una hoja de cálculo. Lo monté así para una empresa de instalaciones eléctricas de Santaella, y te cuento los pasos y los fallos que conviene evitar.
+
+Por Ángel Carrillo, fundador de O.N.E Agency · Publicado el 13 de diciembre de 2026
+
+### Qué necesitas
+
+Un bot de Telegram (se crea gratis hablando con BotFather).
+Una herramienta de automatización como n8n, que recibe los mensajes y ejecuta los pasos.
+Un modelo de IA que entienda el texto y devuelva los datos ordenados.
+Un sitio donde guardar los partes: una hoja de cálculo es suficiente para empezar.
+
+### Paso a paso
+
+Crea el bot. Con BotFather obtienes un identificador y lo conectas a tu herramienta de automatización.
+Recibe el mensaje. El electricista escribe como hablaría con un compañero, por ejemplo: «Joaquín debajo museo, ángel y pino, de 9 a 11, 2 marcos».
+Interpreta con IA. Le pides al modelo que devuelva siempre los mismos campos: cliente, trabajadores, horas y material. Con ejemplos de cómo habla tu equipo acierta mucho más.
+Pregunta solo lo imprescindible. Si falta un dato clave, el bot lo pide; si no, solo confirma el parte para no interrumpir el trabajo.
+Guarda el parte. Se añade una fila a la hoja, con la fecha y quién lo envió.
+Avisa al jefe. Una notificación cuando entra un parte y un resumen al final del día.
+Protege lo guardado. Copia de seguridad automática y un aviso si algún paso falla.
+
+### Errores que conviene evitar
+
+Leer demasiado de la hoja de cálculo. Google limita las lecturas por minuto; si lees muchas hojas cada vez, algunas fallan. Guarda resultados un rato y lee solo lo que cambia.
+Fallos silenciosos. Si una lectura falla, que el sistema lo marque como incompleto en lugar de enseñar datos que parecen buenos.
+Dar a todos el mismo acceso. Define quién ve la facturación y quién solo registra partes.
+Cuento más sobre esto en lo que aprendí montando este sistema.
+
+### Cuándo conviene y cuándo no
+
+Conviene cuando el trabajo ocurre fuera de la oficina y la información se pierde entre la obra y la noche. No hace falta si registras pocos partes al mes y ya los tienes bajo control. Si quieres ver el resultado real, está en el caso publicado, y puedo plantearlo para tu negocio en IA para electricistas e instaladores.
+
+### Preguntas frecuentes
+
+¿Se puede registrar un parte de trabajo por Telegram?Sí. Un bot de Telegram recibe el mensaje, una IA lo convierte en campos ordenados y una herramienta de automatización lo guarda en una hoja de cálculo.
+
+¿Hace falta programar?No necesariamente: con herramientas como n8n se monta sin escribir un programa completo, aunque conviene cuidar los permisos, las copias de seguridad y los fallos.
+
+¿Funciona para otros oficios?Sí. Para fontanería, climatización, reformas o mantenimiento cambia el vocabulario que aprende la IA y los campos del parte, no la idea.
+
+### Sigue leyendo
+
+Lo que aprendí montando un sistema de partes de obra con IA para una empresa de electricidad
+Cómo medir cuántas horas pierde tu negocio en tareas repetitivas
+Todos los servicios
+
+## Qué es un agente de IA y qué puede hacer por un negocio pequeño
+URL: https://angelcarrillo.es/blog/que-es-un-agente-de-ia-para-negocios/
+
+Guía
+
+Qué es un agente de IA y qué puede hacer por un negocio pequeño
+En resumen: Un agente de IA es un programa que, ante un objetivo, decide qué pasos dar y usa herramientas (leer un correo, consultar una hoja de cálculo, enviar un mensaje) en lugar de limitarse a contestar texto. Para un negocio pequeño sirve para tareas que requieren entender lenguaje natural, como registrar partes de trabajo o leer facturas, siempre con supervisión.
+
+Por Ángel Carrillo, fundador de O.N.E Agency · Publicado el 13 de diciembre de 2026
+
+### Agente, chatbot y automatización: tres cosas distintas
+
+Automatización clásicaChatbotAgente de IA
+Qué haceSigue reglas fijasConversa y respondeDecide pasos y usa herramientas
+EjemploSi entra un pedido, avisar al almacénContestar el horario por WhatsAppLeer un mensaje libre y registrar un parte
+FlexibilidadBaja, pero muy fiableMediaAlta, necesita vigilancia
+
+### Ejemplos reales para un negocio pequeño
+
+Registrar partes de trabajo a partir de un mensaje escrito como habla el equipo.
+Leer facturas en PDF o foto y extraer proveedor, fecha, base, IVA y total.
+Clasificar mensajes de clientes y responder los frecuentes, pasando a una persona lo delicado.
+
+### Sus límites
+
+Un agente puede equivocarse, así que necesita permisos acotados, registros de lo que hace y una persona que revise lo dudoso. No conviene darle acceso a todo ni dejar que actúe sin control sobre pagos o datos sensibles. Cuando una tarea sigue siempre las mismas reglas, una automatización clásica es más barata y más fiable.
+
+### ¿Lo necesita tu negocio?
+
+Si tu problema son tareas repetitivas con reglas claras, probablemente no hace falta un agente. Si tienes información en forma de texto libre (mensajes, correos, notas), puede ayudarte. Para decidirlo, prueba el test de qué automatizar primero o cuéntamelo en el diagnóstico gratuito de 30 minutos.
+
+### Preguntas frecuentes
+
+¿Qué es un agente de IA en pocas palabras?Un programa que, dado un objetivo, decide qué pasos dar y usa herramientas como leer un correo o guardar datos, en lugar de limitarse a responder.
+
+¿En qué se diferencia de un chatbot?Un chatbot conversa; un agente además actúa: consulta datos, los guarda o dispara otras acciones.
+
+¿Es seguro dejar que un agente trabaje solo?Solo con permisos acotados, registros de lo que hace y revisión humana de lo dudoso. No se le debe dar libertad total sobre pagos o datos sensibles.
+
+### Sigue leyendo
+
+Partes de trabajo con Telegram e IA: cómo se monta paso a paso
+Qué debe responder un asistente de WhatsApp en un negocio local y qué no
+Todos los servicios
+
+## Cómo automatizar el seguimiento de presupuestos con WhatsApp y email
+URL: https://angelcarrillo.es/blog/seguimiento-de-presupuestos-automatico/
+
+Guía
+
+Cómo automatizar el seguimiento de presupuestos con WhatsApp y email
+En resumen: Para que ningún presupuesto se quede sin seguimiento, regístralo en una hoja con su estado y la fecha, y deja que un flujo automático te recuerde (o envíe, con tu aprobación) un mensaje a los pocos días. Lo importante es decidir cuándo insistir, cuándo parar y que cada mensaje suene a ti.
+
+Por Ángel Carrillo, fundador de O.N.E Agency · Publicado el 13 de diciembre de 2026
+
+### Por qué se pierden los presupuestos
+
+Mandas el presupuesto, el cliente no contesta y, con el trabajo diario, se te olvida volver a escribirle. Casi nunca es falta de interés: es falta de seguimiento. Automatizarlo no significa mandar mensajes a ciegas, sino asegurarte de que te acuerdas a tiempo.
+
+### El método en cuatro pasos
+
+Registra cada presupuesto en una hoja: cliente, importe, fecha y estado (enviado, aceptado, rechazado, en espera).
+Define los avisos. Por ejemplo, un recordatorio a los pocos días de enviarlo y otro más adelante. Los plazos los eliges tú según tu sector.
+Decide quién envía. Lo más prudente es que el flujo te avise y te prepare el mensaje, y lo envíes tú con un clic.
+Para cuando toque. Si el cliente contesta o el estado cambia, se detienen los recordatorios.
+
+### Mensajes que suenan a ti
+
+Un recordatorio corto, con el nombre del cliente y el trabajo concreto, funciona mejor que una plantilla fría. Escribe dos o tres variantes en tu tono y deja que el flujo use la que corresponda.
+
+### Precauciones
+
+Revisa las condiciones vigentes de WhatsApp Business para enviar mensajes a clientes.
+Cuida el consentimiento y la protección de datos: solo escribe a quien te ha pedido el presupuesto.
+Ofrece siempre una forma fácil de decir que no quiere más mensajes.
+
+### Cómo medirlo
+
+Cuenta cuántos presupuestos envías al mes y cuántos se aceptan antes y después de tener el seguimiento. Sin inventar cifras: usa las tuyas. Si quieres montarlo, lo vemos en automatización de tareas o en el diagnóstico gratuito.
+
+### Preguntas frecuentes
+
+¿Se puede automatizar el seguimiento de presupuestos?Sí: con una hoja de estados y un flujo que te recuerda o prepara el mensaje a los pocos días, sin mandar nada a ciegas.
+
+¿Es legal mandar recordatorios por WhatsApp?Depende del consentimiento y de las condiciones de WhatsApp Business. Escribe solo a quien ha pedido el presupuesto, ofrece darse de baja y consulta con tu gestor o asesor si tienes dudas.
+
+¿Cuántos recordatorios son demasiados?Pocos y espaciados. Más de dos o tres sin respuesta suele ser insistir de más.
+
+### Sigue leyendo
+
+Cómo medir cuántas horas pierde tu negocio en tareas repetitivas
+Qué debe responder un asistente de WhatsApp en un negocio local y qué no
+Todos los servicios
+
+## WhatsApp Business o chatbot con IA: cuál necesita tu negocio
+URL: https://angelcarrillo.es/blog/whatsapp-business-o-chatbot-con-ia/
+
+Guía
+
+WhatsApp Business o chatbot con IA: cuál necesita tu negocio
+En resumen: La app WhatsApp Business basta cuando atiendes tú los mensajes y solo necesitas ordenarlos con etiquetas, horario y respuestas rápidas. Un chatbot con IA compensa cuando recibes muchos mensajes repetidos, escriben fuera de horario o quieres agendar citas sin intervenir. Muchos negocios empiezan con lo primero y pasan a lo segundo.
+
+Por Ángel Carrillo, fundador de O.N.E Agency · Publicado el 13 de diciembre de 2026
+
+### Qué hace cada uno
+
+App WhatsApp BusinessChatbot con IA
+Quién contestaTú o tu equipoUn asistente, con paso a personas cuando hace falta
+Fuera de horarioMensaje de ausenciaResponde dudas y agenda citas
+OrdenEtiquetas, catálogo, respuestas rápidasGuarda datos en tu agenda o CRM
+Puesta en marchaInmediataRequiere configuración
+
+### Cuándo basta con la app
+
+Si recibes pocos mensajes al día y los atiendes con tiempo, la app de WhatsApp Business ya te da lo esencial: perfil de empresa, catálogo, etiquetas y respuestas rápidas.
+
+### Cuándo compensa un chatbot con IA
+
+Te escriben las mismas preguntas todos los días (horarios, precios, disponibilidad).
+Pierdes clientes porque contestas tarde o fuera de horario.
+Quieres que las citas se agenden solas y queden en tu calendario.
+
+### Cómo decidir
+
+Empieza por contar cuántos mensajes repetidos recibes y cuántos se quedan sin contestar. Si es un problema habitual, el asistente se amortiza antes. Mira qué debe responder un asistente y qué no y cómo monto el chatbot.
+
+### Preguntas frecuentes
+
+¿Qué diferencia hay entre WhatsApp Business y un chatbot con IA?La app te ayuda a ordenar y contestar tú los mensajes; un chatbot con IA contesta por ti las dudas repetidas, agenda citas y te pasa lo delicado.
+
+¿Necesito la API de WhatsApp para un chatbot?Normalmente sí: se conecta mediante la API oficial o un proveedor homologado, y conviene revisar sus condiciones vigentes.
+
+¿Puedo empezar con la app y pasar después al chatbot?Sí, es lo habitual. Se mantiene el mismo número y se amplía cuando el volumen de mensajes lo justifica.
+
+### Sigue leyendo
+
+Qué debe responder un asistente de WhatsApp en un negocio local y qué no
+Qué es un agente de IA y qué puede hacer por un negocio pequeño
+Todos los servicios
+
+## Cómo elegir a quien automatice tu negocio: 8 preguntas antes de contratar
+URL: https://angelcarrillo.es/blog/como-elegir-quien-automatice-tu-negocio/
+
+Guía
+
+Cómo elegir a quien automatice tu negocio: 8 preguntas antes de contratar
+En resumen: Antes de contratar a quien automatice tu negocio, pídele ver un caso real, pregunta de quién son el código y los datos, qué pasa si algo falla, cuánto cuesta cerrado y cómo lo documenta. Desconfía de quien promete porcentajes de ahorro sin conocer tu negocio o te ata con permanencias.
+
+Por Ángel Carrillo, fundador de O.N.E Agency · Publicado el 13 de diciembre de 2026
+
+### Las 8 preguntas
+
+¿Puedo ver un caso real? Un proyecto que funcione y se pueda enseñar, no solo capturas de ejemplo.
+¿De quién son el código y los datos? Lo razonable es que sean tuyos y estén en tus cuentas.
+¿Qué pasa si algo falla? Avisos de error, copias de seguridad y quién responde.
+¿Presupuesto cerrado o por horas? Pide el alcance por escrito y el plazo.
+¿Hay permanencia? Si te atan a meses de pago sin necesidad, es una señal de alarma.
+¿Dónde se guardan mis datos? Y quién puede verlos.
+¿Cómo lo vas a documentar? Para que no dependas de una sola persona para entender qué hace.
+¿Empezamos pequeño? Mejor un primer proceso que funcione que un proyecto enorme.
+
+### Señales de alarma
+
+Promete porcentajes de ahorro sin haber visto cómo trabajas.
+No enseña ningún caso real ni deja hablar con un cliente.
+Quiere acceso a todo desde el primer día.
+No explica qué hace la IA y qué no.
+
+### Cómo trabajo yo
+
+Empiezo con un diagnóstico gratuito de 30 minutos, te doy un presupuesto cerrado y, si no veo nada que merezca la pena automatizar, te lo digo. Puedes ver un caso real y lo que aprendí con él, y saber más sobre mí. Soy una sola persona, así que hablas siempre conmigo.
+
+### Preguntas frecuentes
+
+¿Qué debo preguntar antes de contratar una automatización?Si puedes ver un caso real, de quién son el código y los datos, qué pasa si algo falla, si el presupuesto es cerrado, si hay permanencia, dónde se guardan los datos y cómo se documenta.
+
+¿Es mejor una agencia grande o una persona?Depende del proyecto. Para negocios pequeños, hablar directamente con quien lo construye evita intermediarios; para algo grande, puede interesar un equipo. Lo importante es ver casos reales.
+
+¿Cuánto cuesta automatizar un negocio?Depende del alcance, los canales y las integraciones. Lo sensato es pedir un presupuesto cerrado después de un diagnóstico.
+
+### Sigue leyendo
+
+Qué es un agente de IA y qué puede hacer por un negocio pequeño
+WhatsApp Business o chatbot con IA: cuál necesita tu negocio
+Todos los servicios
+
+## IA y automatización para electricistas e instaladores
+URL: https://angelcarrillo.es/servicios/ia-para-electricistas-e-instaladores/
+
+Servicio
+
+IA y automatización para electricistas e instaladores
+En resumen: Soy electricista de verano desde los 12 años y he montado un sistema real para una empresa de instalaciones eléctricas de Santaella: partes de obra desde el móvil con un mensaje, avisos al jefe, lectura de facturas con IA y copias de seguridad. Puedo plantearlo para tu empresa de electricidad, fontanería, climatización o reformas.
+
+Por Ángel Carrillo, fundador de O.N.E Agency · Actualizado el 13 de diciembre de 2026
+
+### Los problemas de una empresa de instalaciones
+
+Los partes de obra se apuntan a mano o se intentan recordar por la noche.
+Saber qué se ha facturado y qué se ha cobrado es perseguir información.
+Calcular cuánto se gana con cada trabajo, si se hace, es a mano.
+Los avisos al jefe llegan tarde o no llegan.
+
+### Qué se puede automatizar
+
+Partes de trabajo con un mensaje de Telegram, ordenados por la IA.
+Aviso al jefe y resumen diario de lo trabajado.
+Lectura de facturas y presupuestos con la IA, comparando con el precio de lista.
+Permisos por persona: el jefe lo ve todo, el equipo solo registra.
+Datos en tu propia cuenta y copia de seguridad automática.
+
+### Un caso real en Santaella
+
+Instalaciones Eléctricas Carrillo. Los electricistas escriben el parte como hablarían con un compañero y la IA lo registra; el jefe recibe un aviso en el móvil y un resumen cada tarde, y puede fotografiar una factura para calcular la ganancia real. Ver el caso completo y lo que aprendí construyéndolo.
+
+### Cómo empezamos
+
+Diagnóstico de 30 minutos para ver cómo trabajas hoy.
+Un primer proceso, normalmente los partes, que funcione bien.
+Ampliar por fases con avisos, facturas y presupuestos.
+
+### Preguntas frecuentes
+
+¿Qué puede automatizar una empresa de electricidad o instalaciones con IA?Los partes de obra (con un mensaje de Telegram), los avisos al jefe, la lectura de facturas y presupuestos, y las copias de seguridad de los datos.
+
+¿Sirve solo para electricistas?No. Sirve para cualquier oficio de campo con el mismo problema: fontanería, climatización, reformas o mantenimiento.
+
+¿Hace falta pagar licencias por usuario?No. La app es propia de la empresa y el resto corre sobre herramientas que una pyme puede usar sin pagar licencias por usuario.
+
+¿Cuánto tarda en estar listo?Depende del alcance: un agente de Telegram que registre un solo tipo de parte puede estar en pocas semanas; una app completa se hace por fases. En el diagnóstico gratuito te doy un plazo concreto.
+
+### Otros servicios relacionados
+
+Automatización de tareas repetitivas
+Automatizar facturas con IA
+Agencia de IA en Córdoba
+
+## Glosario de automatización e IA para negocios
+URL: https://angelcarrillo.es/glosario/
+
+Glosario
+
+Glosario de automatización e IA para negocios
+En resumen: Definiciones cortas y sin tecnicismos de los términos que aparecen cuando hablas de automatizar tu negocio con inteligencia artificial.
+
+Por Ángel Carrillo · Actualizado el 13 de diciembre de 2026
+
+### Agente de IA
+
+Programa que, ante un objetivo, decide qué pasos dar y usa herramientas (leer un correo, consultar una hoja, enviar un mensaje) en lugar de limitarse a responder texto.
+
+### API
+
+Forma estandarizada en que una aplicación permite que otra le pida datos o le ordene acciones, sin que una persona intervenga.
+
+### Automatización
+
+Hacer que una tarea que se repite (copiar datos, enviar un aviso, actualizar una hoja) se ejecute sola, siguiendo reglas definidas.
+
+### Chatbot
+
+Programa que conversa con los clientes por WhatsApp o desde una web y responde a preguntas habituales.
+
+### CRM
+
+Programa para organizar los contactos y oportunidades de un negocio: quién es cada cliente, qué se le ha ofrecido y qué falta por hacer.
+
+### Flujo de trabajo
+
+Secuencia de pasos conectados que se ejecutan automáticamente cuando ocurre algo, por ejemplo: llega un pedido, se guarda, se avisa y se factura.
+
+### Integración
+
+Conexión entre dos o más aplicaciones para que compartan datos automáticamente, como tu tienda online y tu contabilidad.
+
+### Modelo de lenguaje (LLM)
+
+Sistema de inteligencia artificial entrenado con muchísimo texto que entiende y genera lenguaje natural; es la base de los asistentes y de la lectura de documentos con IA.
+
+### n8n
+
+Herramienta de automatización que conecta aplicaciones mediante flujos visuales, y que puede alojarse en un servidor propio.
+
+### OCR
+
+Tecnología que convierte el texto de una imagen o un PDF escaneado en texto digital; la lectura con IA va un paso más allá porque entiende qué significa cada dato.
+
+### Prompt
+
+Instrucción que se da a un modelo de IA para decirle qué debe hacer y cómo debe responder.
+
+### Webhook
+
+Aviso automático que una aplicación envía a otra en cuanto ocurre algo, como un pago recibido o un formulario enviado.
+
+### Sigue leyendo
+
+Qué es un agente de IA y qué puede hacer por un negocio pequeño
+Todas las guías del blog
+Servicios
+
